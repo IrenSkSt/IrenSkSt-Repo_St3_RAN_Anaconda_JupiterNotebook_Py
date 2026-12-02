@@ -1,1 +1,1 @@
-***Практика Anaconda -> JupiterNotebook -> Python
+**Практика Anaconda -> JupiterNotebook -> Python**
